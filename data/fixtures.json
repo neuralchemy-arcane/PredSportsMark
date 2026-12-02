@@ -1,41 +1,5 @@
 [
   {
-    "date": "2026-11-29T16:30:00Z",
-    "status": "upcoming",
-    "league": "Premier League",
-    "venue": "Emirates Stadium",
-    "home": {
-      "name": "Arsenal F.C.",
-      "kgmid": "/m/0xbm",
-      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/4us2nCgl6kgZc0t3hpW75Q_500x500.png"
-    },
-    "away": {
-      "name": "Manchester City F.C.",
-      "kgmid": "/m/01634x",
-      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/z44l-a0W1v5FmgPnemV6Xw_500x500.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
-    "date": "2026-12-01T20:00:00Z",
-    "status": "upcoming",
-    "league": "Premier League",
-    "venue": "Coventry Building Society Arena",
-    "home": {
-      "name": "Coventry City Football Club",
-      "kgmid": "/m/0284gc",
-      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/KHpmY4tIwqiutl8Cfl0MAw_500x500.png"
-    },
-    "away": {
-      "name": "Ipswich Town F.C.",
-      "kgmid": "/m/01zhs3",
-      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/56vquJBk5U16Dng7txLXCw_500x500.png"
-    },
-    "homeGoals": null,
-    "awayGoals": null
-  },
-  {
     "date": "2026-12-02T19:30:00Z",
     "status": "upcoming",
     "league": "Premier League",
