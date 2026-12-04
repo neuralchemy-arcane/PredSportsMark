@@ -2,22 +2,24 @@
   {
     "teams": [
       {
-        "name": "Manchester City F.C.",
-        "short_name": "Man City",
-        "short_code": "MCI",
-        "kgmid": "/m/01634x",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/z44l-a0W1v5FmgPnemV6Xw_500x500.png",
-        "score": 1,
-        "score_original": "1"
+        "name": "Brentford F.C.",
+        "short_name": "Brentford",
+        "short_code": "BRE",
+        "kgmid": "/m/02b0y3",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/QOUce0WQBYqnkSmN6_TxGA_500x500.png",
+        "score": 4,
+        "score_original": "4",
+        "win": true
       },
       {
-        "name": "Fulham F.C.",
-        "short_name": "Fulham",
-        "short_code": "FUL",
-        "kgmid": "/m/02_lt",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Gh7_5p3n364p4vxeM8FhNg_500x500.png",
-        "score": 1,
-        "score_original": "1"
+        "name": "Everton F.C.",
+        "short_name": "Everton",
+        "short_code": "EVE",
+        "kgmid": "/m/0mmd6",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/C3J47ea36cMBc4XPbp9aaA_500x500.png",
+        "score": 0,
+        "score_original": "0",
+        "red_card": true
       }
     ],
     "league": {
@@ -26,53 +28,53 @@
       "kgmid": "/m/02_tc"
     },
     "venue": {
-      "name": "Etihad Stadium",
-      "location": "Manchester",
-      "kgmid": "/m/02nycb"
+      "name": "Gtech Community Stadium",
+      "location": "Brentford",
+      "kgmid": "/m/043sj5f"
     },
     "status": "finished",
     "status_original": "FT",
-    "kgmid": "/g/11z947pwy0",
-    "serpapi_link": "https://serpapi.com/search.json?engine=google_sports&hl=en&kgmid=%2Fg%2F11z947pwy0&sp=ft&type=game",
-    "start_time": "2026-11-21T12:30:00Z",
-    "end_time": "2026-11-21T14:21:18Z",
+    "kgmid": "/g/11zg3590f2",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_sports&hl=en&kgmid=%2Fg%2F11zg3590f2&sp=ft&type=game",
+    "start_time": "2026-11-23T20:00:00Z",
+    "end_time": "2026-11-23T22:02:12Z",
     "highlights": [
       {
         "title": "Match recap",
-        "source_title": "Manchester City v. Fulham | PREMIER LEAGUE HIGHLIGHTS | 11/21/2026",
-        "link": "https://www.youtube.com/watch?v=DWlZvq3qtKU&feature=onebox",
-        "duration": "10:49",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/Ur1Rn9oyWisq6HLP_768x432.jpg",
-        "posted_at": "2026-11-21T15:01:38Z"
+        "source_title": "Brentford v. Everton | PREMIER LEAGUE HIGHLIGHTS | 11/23/2026",
+        "link": "https://www.youtube.com/watch?v=amHGzfq9DCw&feature=onebox",
+        "duration": "10:46",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/5WDjPURm1_vOKs_v_768x432.jpg",
+        "posted_at": "2026-11-23T22:49:20Z"
       },
       {
         "title": "Match recap",
-        "link": "https://nbcsports.com/stories/games/6b01aa0e4831c2d25731e966.html",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/7yWt2kRA5f72mXf5_768x432.jpg",
-        "posted_at": "2026-11-21T14:26:38Z"
+        "link": "https://nbcsports.com/stories/games/6b04b9139e0f5dc080188976.html",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/8Zk46tLZHDIKS-e3_768x432.jpg",
+        "posted_at": "2026-11-23T22:07:38Z"
       }
     ]
   },
   {
     "teams": [
       {
-        "name": "AFC Bournemouth",
-        "short_name": "Bournemouth",
-        "short_code": "BOU",
-        "kgmid": "/m/02b0xq",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/IcOt-hrK04B-RlRwI3R0yA_500x500.png",
-        "score": 2,
-        "score_original": "2",
-        "win": true
-      },
-      {
         "name": "Nottingham Forest F.C.",
         "short_name": "Nottm Forest",
         "short_code": "NFO",
         "kgmid": "/m/014nzp",
         "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Zr6FbE-8pDH7UBpWCO8U9A_500x500.png",
-        "score": 0,
-        "score_original": "0"
+        "score": 3,
+        "score_original": "3",
+        "win": true
+      },
+      {
+        "name": "Chelsea F.C.",
+        "short_name": "Chelsea",
+        "short_code": "CHE",
+        "kgmid": "/m/023fb",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/fhBITrIlbQxhVB6IjxUO6Q_500x500.png",
+        "score": 2,
+        "score_original": "2"
       }
     ],
     "league": {
@@ -81,30 +83,29 @@
       "kgmid": "/m/02_tc"
     },
     "venue": {
-      "name": "Vitality Stadium",
-      "location": "Bournemouth",
-      "kgmid": "/m/05zmr5"
+      "name": "City Ground",
+      "kgmid": "/m/067xm9"
     },
     "status": "finished",
     "status_original": "FT",
-    "kgmid": "/g/11nqddh8ql",
-    "serpapi_link": "https://serpapi.com/search.json?engine=google_sports&hl=en&kgmid=%2Fg%2F11nqddh8ql&sp=ft&type=game",
-    "start_time": "2026-11-21T15:00:00Z",
-    "end_time": "2026-11-21T16:52:57Z",
+    "kgmid": "/g/11zg35g186",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_sports&hl=en&kgmid=%2Fg%2F11zg35g186&sp=ft&type=game",
+    "start_time": "2026-11-27T20:00:00Z",
+    "end_time": "2026-11-27T21:53:48Z",
     "highlights": [
       {
         "title": "Match recap",
-        "source_title": "Bournemouth v. Nottingham Forest | PREMIER LEAGUE HIGHLIGHTS | 11/21/2026",
-        "link": "https://www.youtube.com/watch?v=cacYEeP4tFU&feature=onebox",
-        "duration": "9:21",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/0lEIDw-HnPQEjKXl_768x432.jpg",
-        "posted_at": "2026-11-21T17:40:35Z"
+        "source_title": "Nottingham Forest v. Chelsea | PREMIER LEAGUE HIGHLIGHTS | 11/27/2026",
+        "link": "https://www.youtube.com/watch?v=SqIUZDGAvXM&feature=onebox",
+        "duration": "12:01",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/oO933ZjGVtytGqFK_768x432.jpg",
+        "posted_at": "2026-11-28T13:29:51Z"
       },
       {
         "title": "Match recap",
-        "link": "https://nbcsports.com/stories/games/6b01b2b14831c2d25731ea45.html",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/Gh4LY-_6AgU3yeID_768x432.jpg",
-        "posted_at": "2026-11-21T15:04:25Z"
+        "link": "https://nbcsports.com/stories/games/6b09fd150b2af51ce96e66e7.html",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/dPLQj0hDdy869ffF_768x432.jpg",
+        "posted_at": "2026-11-27T22:00:14Z"
       }
     ]
   }
