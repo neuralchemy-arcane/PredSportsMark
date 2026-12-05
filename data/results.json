@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-05T12:30:00Z",
+    "status": "finished",
+    "league": "Premier League",
+    "venue": "Stamford Bridge",
+    "home": {
+      "name": "Chelsea F.C.",
+      "kgmid": "/m/023fb",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/fhBITrIlbQxhVB6IjxUO6Q_500x500.png"
+    },
+    "away": {
+      "name": "Liverpool F.C.",
+      "kgmid": "/m/04ltf",
+      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/nGfV05dipbAc7zzojivKew_500x500.png"
+    },
+    "homeGoals": 3,
+    "awayGoals": 0
+  },
+  {
     "date": "2026-12-03T20:00:00Z",
     "status": "finished",
     "league": "Premier League",
@@ -358,23 +376,5 @@
     },
     "homeGoals": 3,
     "awayGoals": 2
-  },
-  {
-    "date": "2026-11-23T20:00:00Z",
-    "status": "finished",
-    "league": "Premier League",
-    "venue": "Gtech Community Stadium",
-    "home": {
-      "name": "Brentford F.C.",
-      "kgmid": "/m/02b0y3",
-      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/QOUce0WQBYqnkSmN6_TxGA_500x500.png"
-    },
-    "away": {
-      "name": "Everton F.C.",
-      "kgmid": "/m/0mmd6",
-      "logo": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/C3J47ea36cMBc4XPbp9aaA_500x500.png"
-    },
-    "homeGoals": 4,
-    "awayGoals": 0
   }
 ]
