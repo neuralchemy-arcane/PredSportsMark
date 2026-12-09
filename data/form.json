@@ -493,14 +493,6 @@
   ],
   "Manchester City F.C.": [
     {
-      "date": "2026-10-24T11:30:00Z",
-      "home": "Aston Villa F.C.",
-      "away": "Manchester City F.C.",
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "teamIsHome": false
-    },
-    {
       "date": "2026-10-28T19:30:00Z",
       "home": "Manchester City F.C.",
       "away": "Brighton & Hove Albion F.C.",
@@ -569,6 +561,14 @@
       "home": "Brentford F.C.",
       "away": "Manchester City F.C.",
       "homeGoals": 1,
+      "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-08T20:00:00Z",
+      "home": "FC Barcelona",
+      "away": "Manchester City F.C.",
+      "homeGoals": 2,
       "awayGoals": 1,
       "teamIsHome": false
     }
