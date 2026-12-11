@@ -329,14 +329,6 @@
   ],
   "Liverpool F.C.": [
     {
-      "date": "2026-10-25T14:00:00Z",
-      "home": "Liverpool F.C.",
-      "away": "Brighton & Hove Albion F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
       "date": "2026-10-28T20:00:00Z",
       "home": "Liverpool F.C.",
       "away": "Chelsea F.C.",
@@ -407,6 +399,14 @@
       "homeGoals": 3,
       "awayGoals": 0,
       "teamIsHome": false
+    },
+    {
+      "date": "2026-12-09T20:00:00Z",
+      "home": "Liverpool F.C.",
+      "away": "FC Porto",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "teamIsHome": true
     }
   ],
   "Leeds United F.C.": [
@@ -657,14 +657,6 @@
   ],
   "Brighton & Hove Albion F.C.": [
     {
-      "date": "2026-10-25T14:00:00Z",
-      "home": "Liverpool F.C.",
-      "away": "Brighton & Hove Albion F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": false
-    },
-    {
       "date": "2026-10-28T19:30:00Z",
       "home": "Manchester City F.C.",
       "away": "Brighton & Hove Albion F.C.",
@@ -735,6 +727,14 @@
       "homeGoals": 0,
       "awayGoals": 0,
       "teamIsHome": false
+    },
+    {
+      "date": "2026-12-10T20:00:00Z",
+      "home": "Brighton & Hove Albion F.C.",
+      "away": "AS Monaco",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "teamIsHome": true
     }
   ],
   "Everton F.C.": [
