@@ -165,14 +165,6 @@
   ],
   "AFC Bournemouth": [
     {
-      "date": "2026-10-31T15:00:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Leeds United F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
       "date": "2026-11-05T17:45:00Z",
       "home": "AC Sparta Praha",
       "away": "AFC Bournemouth",
@@ -242,6 +234,14 @@
       "away": "AFC Bournemouth",
       "homeGoals": 4,
       "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-16T20:00:00Z",
+      "home": "Liverpool F.C.",
+      "away": "AFC Bournemouth",
+      "homeGoals": 4,
+      "awayGoals": 2,
       "teamIsHome": false
     }
   ],
@@ -657,14 +657,6 @@
   ],
   "Liverpool F.C.": [
     {
-      "date": "2026-11-01T16:30:00Z",
-      "home": "Liverpool F.C.",
-      "away": "Arsenal F.C.",
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "teamIsHome": true
-    },
-    {
       "date": "2026-11-04T17:45:00Z",
       "home": "Fenerbahçe SK",
       "away": "Liverpool F.C.",
@@ -734,6 +726,14 @@
       "away": "Leeds United F.C.",
       "homeGoals": 0,
       "awayGoals": 0,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-16T20:00:00Z",
+      "home": "Liverpool F.C.",
+      "away": "AFC Bournemouth",
+      "homeGoals": 4,
+      "awayGoals": 2,
       "teamIsHome": true
     }
   ],
