@@ -2,21 +2,76 @@
   {
     "teams": [
       {
-        "name": "Brighton & Hove Albion F.C.",
-        "short_name": "Brighton",
-        "short_code": "BHA",
-        "kgmid": "/m/0j2pg",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/EKIe0e-ZIphOcfQAwsuEEQ_500x500.png",
-        "score": 2,
-        "score_original": "2",
-        "win": true
+        "name": "Brentford F.C.",
+        "short_name": "Brentford",
+        "short_code": "BRE",
+        "kgmid": "/m/02b0y3",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/QOUce0WQBYqnkSmN6_TxGA_500x500.png",
+        "score": 1,
+        "score_original": "1",
+        "red_card": true
       },
       {
-        "name": "Everton F.C.",
-        "short_name": "Everton",
-        "short_code": "EVE",
-        "kgmid": "/m/0mmd6",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/C3J47ea36cMBc4XPbp9aaA_500x500.png",
+        "name": "Newcastle United F.C.",
+        "short_name": "Newcastle",
+        "short_code": "NEW",
+        "kgmid": "/m/0fvly",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/96CcNNQ0AYDAbssP0V9LuQ_500x500.png",
+        "score": 4,
+        "score_original": "4",
+        "win": true
+      }
+    ],
+    "league": {
+      "name": "Premier League",
+      "short_code": "EPL",
+      "kgmid": "/m/02_tc"
+    },
+    "venue": {
+      "name": "Gtech Community Stadium",
+      "location": "Brentford",
+      "kgmid": "/m/043sj5f"
+    },
+    "status": "finished",
+    "status_original": "FT",
+    "kgmid": "/g/11z947vj8d",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_sports&hl=en&kgmid=%2Fg%2F11z947vj8d&sp=ft&type=game",
+    "start_time": "2026-12-19T12:30:00Z",
+    "end_time": "2026-12-19T14:26:49Z",
+    "highlights": [
+      {
+        "title": "Match recap",
+        "source_title": "Brentford v. Newcastle United | PREMIER LEAGUE HIGHLIGHTS | 12/19/2026",
+        "link": "https://www.youtube.com/watch?v=k0rFNOzqhYM&feature=onebox",
+        "duration": "11:26",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/lNbz313EeKYxKXj5_768x432.jpg",
+        "posted_at": "2026-12-19T15:13:14Z"
+      },
+      {
+        "title": "Match recap",
+        "link": "https://nbcsports.com/stories/games/6b269595ae4711a4839c6e97.html",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/H5uS9b5P5KLYrrnH_768x432.jpg",
+        "posted_at": "2026-12-19T14:33:19Z"
+      }
+    ]
+  },
+  {
+    "teams": [
+      {
+        "name": "AFC Bournemouth",
+        "short_name": "Bournemouth",
+        "short_code": "BOU",
+        "kgmid": "/m/02b0xq",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/IcOt-hrK04B-RlRwI3R0yA_500x500.png",
+        "score": 1,
+        "score_original": "1"
+      },
+      {
+        "name": "Coventry City Football Club",
+        "short_name": "Coventry",
+        "short_code": "COV",
+        "kgmid": "/m/0284gc",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/KHpmY4tIwqiutl8Cfl0MAw_500x500.png",
         "score": 1,
         "score_original": "1"
       }
@@ -27,84 +82,30 @@
       "kgmid": "/m/02_tc"
     },
     "venue": {
-      "name": "American Express Stadium",
-      "location": "Brighton and Hove",
-      "kgmid": "/m/041m7v"
+      "name": "Vitality Stadium",
+      "location": "Bournemouth",
+      "kgmid": "/m/05zmr5"
     },
     "status": "finished",
     "status_original": "FT",
-    "kgmid": "/g/11nqddm7jx",
-    "serpapi_link": "https://serpapi.com/search.json?engine=google_sports&hl=en&kgmid=%2Fg%2F11nqddm7jx&sp=ft&type=game",
-    "start_time": "2026-12-13T14:00:00Z",
-    "end_time": "2026-12-13T15:55:25Z",
+    "kgmid": "/g/11nqdf4m6x",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_sports&hl=en&kgmid=%2Fg%2F11nqdf4m6x&sp=ft&type=game",
+    "start_time": "2026-12-19T15:00:00Z",
+    "end_time": "2026-12-19T16:52:35Z",
     "highlights": [
       {
         "title": "Match recap",
-        "source_title": "Brighton v. Everton | PREMIER LEAGUE HIGHLIGHTS | 12/13/2026",
-        "link": "https://www.youtube.com/watch?v=yYFR86uUlUg&feature=onebox",
-        "duration": "11:12",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/CFN5VT8oewfflcJv_768x432.jpg",
-        "posted_at": "2026-12-13T16:38:42Z"
+        "source_title": "Bournemouth v. Coventry City | PREMIER LEAGUE HIGHLIGHTS | 12/19/2026",
+        "link": "https://www.youtube.com/watch?v=ubp8tj_h2hM&feature=onebox",
+        "duration": "11:46",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/0xOxSUwemdfnsGNS_768x432.jpg",
+        "posted_at": "2026-12-19T18:43:07Z"
       },
       {
         "title": "Match recap",
-        "link": "https://nbcsports.com/stories/games/6b1ec13e5f7525a7fe7d2378.html",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/0p7V1AFU1-jV9XlR_768x432.jpg",
-        "posted_at": "2026-12-13T16:01:25Z"
-      }
-    ]
-  },
-  {
-    "teams": [
-      {
-        "name": "Sunderland A.F.C.",
-        "short_name": "Sunderland",
-        "short_code": "SUN",
-        "kgmid": "/m/0196bp",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/CQFeTfHrtxqgr3VKWtTwfA_500x500.png",
-        "score": 2,
-        "score_original": "2"
-      },
-      {
-        "name": "Nottingham Forest F.C.",
-        "short_name": "Nottm Forest",
-        "short_code": "NFO",
-        "kgmid": "/m/014nzp",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Zr6FbE-8pDH7UBpWCO8U9A_500x500.png",
-        "score": 2,
-        "score_original": "2"
-      }
-    ],
-    "league": {
-      "name": "Premier League",
-      "short_code": "EPL",
-      "kgmid": "/m/02_tc"
-    },
-    "venue": {
-      "name": "Stadium of Light",
-      "location": "Sunderland",
-      "kgmid": "/m/01v80j"
-    },
-    "status": "finished",
-    "status_original": "FT",
-    "kgmid": "/g/11nqdf20fs",
-    "serpapi_link": "https://serpapi.com/search.json?engine=google_sports&hl=en&kgmid=%2Fg%2F11nqdf20fs&sp=ft&type=game",
-    "start_time": "2026-12-13T14:00:00Z",
-    "end_time": "2026-12-13T15:55:54Z",
-    "highlights": [
-      {
-        "title": "Match recap",
-        "source_title": "Sunderland v. Nottingham Forest | PREMIER LEAGUE HIGHLIGHTS | 12/13/2026",
-        "link": "https://www.youtube.com/watch?v=crL0JJkumKQ&feature=onebox",
-        "duration": "12:10",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/a9fokaWtAh_X7eSv_768x432.jpg",
-        "posted_at": "2026-12-13T18:02:53Z"
-      },
-      {
-        "title": "Match recap",
-        "link": "https://nbcsports.com/stories/games/6b1ea5d13171691f2aea5082.html",
-        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/Tyyz8U3jifJ6Y-sL_768x432.jpg",
-        "posted_at": "2026-12-13T14:04:31Z"
+        "link": "https://nbcsports.com/stories/games/6b269d064137b63b25b85c35.html",
+        "thumbnail": "https://ssl.gstatic.com/onebox/media/sports/videos/vita/7WEv7-LfQOT_KxTi_768x432.jpg",
+        "posted_at": "2026-12-19T15:05:05Z"
       }
     ]
   }
