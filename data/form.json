@@ -1,95 +1,5 @@
 {
-  "Hull City A.F.C.": [
-    {
-      "date": "2026-10-25T14:00:00Z",
-      "home": "Hull City A.F.C.",
-      "away": "Brentford F.C.",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-10-31T15:00:00Z",
-      "home": "Hull City A.F.C.",
-      "away": "Ipswich Town F.C.",
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-11-07T15:00:00Z",
-      "home": "Arsenal F.C.",
-      "away": "Hull City A.F.C.",
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-11-22T14:00:00Z",
-      "home": "Hull City A.F.C.",
-      "away": "Brighton & Hove Albion F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-11-29T14:05:00Z",
-      "home": "Crystal Palace F.C.",
-      "away": "Hull City A.F.C.",
-      "homeGoals": 2,
-      "awayGoals": 3,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-02T19:30:00Z",
-      "home": "Hull City A.F.C.",
-      "away": "Nottingham Forest F.C.",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-05T15:00:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Hull City A.F.C.",
-      "homeGoals": 0,
-      "awayGoals": 2,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-14T20:00:00Z",
-      "home": "Hull City A.F.C.",
-      "away": "Tottenham Hotspur F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-19T15:00:00Z",
-      "home": "Manchester City F.C.",
-      "away": "Hull City A.F.C.",
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-26T17:30:00Z",
-      "home": "Hull City A.F.C.",
-      "away": "Liverpool F.C.",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "teamIsHome": true
-    }
-  ],
   "Leeds United F.C.": [
-    {
-      "date": "2026-10-25T16:30:00Z",
-      "home": "Sunderland A.F.C.",
-      "away": "Leeds United F.C.",
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "teamIsHome": false
-    },
     {
       "date": "2026-10-31T15:00:00Z",
       "home": "AFC Bournemouth",
@@ -161,181 +71,17 @@
       "homeGoals": 2,
       "awayGoals": 0,
       "teamIsHome": false
-    }
-  ],
-  "Tottenham Hotspur F.C.": [
-    {
-      "date": "2026-10-24T16:30:00Z",
-      "home": "Chelsea F.C.",
-      "away": "Tottenham Hotspur F.C.",
-      "homeGoals": 0,
-      "awayGoals": 2,
-      "teamIsHome": false
     },
     {
-      "date": "2026-10-31T17:30:00Z",
-      "home": "Tottenham Hotspur F.C.",
-      "away": "Crystal Palace F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-11-07T12:30:00Z",
-      "home": "Leeds United F.C.",
-      "away": "Tottenham Hotspur F.C.",
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-11-21T15:00:00Z",
-      "home": "Tottenham Hotspur F.C.",
-      "away": "Ipswich Town F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-11-29T14:05:00Z",
-      "home": "Sunderland A.F.C.",
-      "away": "Tottenham Hotspur F.C.",
-      "homeGoals": 0,
-      "awayGoals": 2,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-03T20:00:00Z",
-      "home": "Tottenham Hotspur F.C.",
-      "away": "Fulham F.C.",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-06T16:30:00Z",
-      "home": "Tottenham Hotspur F.C.",
-      "away": "Arsenal F.C.",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-14T20:00:00Z",
+      "date": "2026-12-29T19:30:00Z",
       "home": "Hull City A.F.C.",
-      "away": "Tottenham Hotspur F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-19T17:30:00Z",
-      "home": "Liverpool F.C.",
-      "away": "Tottenham Hotspur F.C.",
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-26T15:00:00Z",
-      "home": "Tottenham Hotspur F.C.",
-      "away": "AFC Bournemouth",
-      "homeGoals": 1,
-      "awayGoals": 0,
-      "teamIsHome": true
-    }
-  ],
-  "Brighton & Hove Albion F.C.": [
-    {
-      "date": "2026-11-22T14:00:00Z",
-      "home": "Hull City A.F.C.",
-      "away": "Brighton & Hove Albion F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-11-26T17:45:00Z",
-      "home": "Brighton & Hove Albion F.C.",
-      "away": "CS Universitatea Craiova",
-      "homeGoals": 4,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-11-29T14:05:00Z",
-      "home": "Brighton & Hove Albion F.C.",
-      "away": "Newcastle United F.C.",
+      "away": "Leeds United F.C.",
       "homeGoals": 0,
-      "awayGoals": 1,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-02T20:15:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion F.C.",
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-05T17:30:00Z",
-      "home": "Nottingham Forest F.C.",
-      "away": "Brighton & Hove Albion F.C.",
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-10T20:00:00Z",
-      "home": "Brighton & Hove Albion F.C.",
-      "away": "AS Monaco",
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-13T14:00:00Z",
-      "home": "Brighton & Hove Albion F.C.",
-      "away": "Everton F.C.",
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-17T20:00:00Z",
-      "home": "Panathinaikos F.C.",
-      "away": "Brighton & Hove Albion F.C.",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-20T14:00:00Z",
-      "home": "Brighton & Hove Albion F.C.",
-      "away": "Ipswich Town F.C.",
-      "homeGoals": 4,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-26T15:00:00Z",
-      "home": "Fulham F.C.",
-      "away": "Brighton & Hove Albion F.C.",
-      "homeGoals": 0,
-      "awayGoals": 4,
+      "awayGoals": 5,
       "teamIsHome": false
     }
   ],
   "Everton F.C.": [
-    {
-      "date": "2026-11-02T20:00:00Z",
-      "home": "Newcastle United F.C.",
-      "away": "Everton F.C.",
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "teamIsHome": false
-    },
     {
       "date": "2026-11-06T20:00:00Z",
       "home": "Everton F.C.",
@@ -407,138 +153,146 @@
       "homeGoals": 0,
       "awayGoals": 2,
       "teamIsHome": true
-    }
-  ],
-  "Manchester City F.C.": [
-    {
-      "date": "2026-11-21T12:30:00Z",
-      "home": "Manchester City F.C.",
-      "away": "Fulham F.C.",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "teamIsHome": true
     },
     {
-      "date": "2026-11-24T20:00:00Z",
-      "home": "Manchester City F.C.",
-      "away": "SSC Napoli",
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-11-29T16:30:00Z",
-      "home": "Arsenal F.C.",
+      "date": "2026-12-29T20:15:00Z",
+      "home": "Everton F.C.",
       "away": "Manchester City F.C.",
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-02T19:30:00Z",
-      "home": "Manchester City F.C.",
-      "away": "Leeds United F.C.",
-      "homeGoals": 2,
+      "homeGoals": 0,
       "awayGoals": 0,
       "teamIsHome": true
-    },
-    {
-      "date": "2026-12-05T20:00:00Z",
-      "home": "Brentford F.C.",
-      "away": "Manchester City F.C.",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-08T20:00:00Z",
-      "home": "FC Barcelona",
-      "away": "Manchester City F.C.",
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-12T17:30:00Z",
-      "home": "Manchester City F.C.",
-      "away": "Chelsea F.C.",
-      "homeGoals": 3,
-      "awayGoals": 3,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-15T20:00:00Z",
-      "home": "Manchester City F.C.",
-      "away": "Bradford City AFC",
-      "homeGoals": 5,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-19T15:00:00Z",
-      "home": "Manchester City F.C.",
-      "away": "Hull City A.F.C.",
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-26T20:00:00Z",
-      "home": "Newcastle United F.C.",
-      "away": "Manchester City F.C.",
-      "homeGoals": 1,
-      "awayGoals": 2,
-      "teamIsHome": false
     }
   ],
-  "Crystal Palace F.C.": [
+  "Brighton & Hove Albion F.C.": [
     {
-      "date": "2026-11-21T15:00:00Z",
-      "home": "Coventry City Football Club",
-      "away": "Crystal Palace F.C.",
-      "homeGoals": 3,
-      "awayGoals": 2,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-11-26T20:00:00Z",
-      "home": "Crystal Palace F.C.",
-      "away": "Real Sociedad",
-      "homeGoals": 2,
-      "awayGoals": 1,
+      "date": "2026-11-26T17:45:00Z",
+      "home": "Brighton & Hove Albion F.C.",
+      "away": "CS Universitatea Craiova",
+      "homeGoals": 4,
+      "awayGoals": 0,
       "teamIsHome": true
     },
     {
       "date": "2026-11-29T14:05:00Z",
-      "home": "Crystal Palace F.C.",
-      "away": "Hull City A.F.C.",
-      "homeGoals": 2,
-      "awayGoals": 3,
+      "home": "Brighton & Hove Albion F.C.",
+      "away": "Newcastle United F.C.",
+      "homeGoals": 0,
+      "awayGoals": 1,
       "teamIsHome": true
     },
     {
-      "date": "2026-12-02T19:30:00Z",
-      "home": "Chelsea F.C.",
-      "away": "Crystal Palace F.C.",
+      "date": "2026-12-02T20:15:00Z",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion F.C.",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-05T17:30:00Z",
+      "home": "Nottingham Forest F.C.",
+      "away": "Brighton & Hove Albion F.C.",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-10T20:00:00Z",
+      "home": "Brighton & Hove Albion F.C.",
+      "away": "AS Monaco",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-13T14:00:00Z",
+      "home": "Brighton & Hove Albion F.C.",
+      "away": "Everton F.C.",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-17T20:00:00Z",
+      "home": "Panathinaikos F.C.",
+      "away": "Brighton & Hove Albion F.C.",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-20T14:00:00Z",
+      "home": "Brighton & Hove Albion F.C.",
+      "away": "Ipswich Town F.C.",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-26T15:00:00Z",
+      "home": "Fulham F.C.",
+      "away": "Brighton & Hove Albion F.C.",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-29T19:30:00Z",
+      "home": "Tottenham Hotspur F.C.",
+      "away": "Brighton & Hove Albion F.C.",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "teamIsHome": false
+    }
+  ],
+  "Manchester United F.C.": [
+    {
+      "date": "2026-11-22T16:30:00Z",
+      "home": "Liverpool F.C.",
+      "away": "Manchester United F.C.",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-11-25T20:00:00Z",
+      "home": "Sporting CP",
+      "away": "Manchester United F.C.",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-11-28T15:00:00Z",
+      "home": "Manchester United F.C.",
+      "away": "Brentford F.C.",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-02T20:15:00Z",
+      "home": "Newcastle United F.C.",
+      "away": "Manchester United F.C.",
       "homeGoals": 2,
       "awayGoals": 1,
       "teamIsHome": false
     },
     {
-      "date": "2026-12-05T15:00:00Z",
-      "home": "Aston Villa F.C.",
-      "away": "Crystal Palace F.C.",
+      "date": "2026-12-05T16:35:00Z",
+      "home": "Manchester United F.C.",
+      "away": "Coventry City Football Club",
       "homeGoals": 3,
-      "awayGoals": 3,
-      "teamIsHome": false
+      "awayGoals": 1,
+      "teamIsHome": true
     },
     {
-      "date": "2026-12-10T17:45:00Z",
-      "home": "Jagiellonia Białystok",
-      "away": "Crystal Palace F.C.",
-      "homeGoals": 2,
-      "awayGoals": 2,
-      "teamIsHome": false
+      "date": "2026-12-08T20:00:00Z",
+      "home": "Manchester United F.C.",
+      "away": "RB Leipzig",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "teamIsHome": true
     },
     {
       "date": "2026-12-13T19:00:00Z",
@@ -546,6 +300,80 @@
       "away": "Manchester United F.C.",
       "homeGoals": 2,
       "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-20T16:30:00Z",
+      "home": "Arsenal F.C.",
+      "away": "Manchester United F.C.",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-27T16:30:00Z",
+      "home": "Manchester United F.C.",
+      "away": "Nottingham Forest F.C.",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-30T19:30:00Z",
+      "home": "Manchester United F.C.",
+      "away": "Sunderland A.F.C.",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "teamIsHome": true
+    }
+  ],
+  "Sunderland A.F.C.": [
+    {
+      "date": "2026-11-26T20:00:00Z",
+      "home": "Sunderland A.F.C.",
+      "away": "Jagiellonia Białystok",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-11-29T14:05:00Z",
+      "home": "Sunderland A.F.C.",
+      "away": "Tottenham Hotspur F.C.",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-02T19:30:00Z",
+      "home": "Liverpool F.C.",
+      "away": "Sunderland A.F.C.",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-06T14:00:00Z",
+      "home": "Newcastle United F.C.",
+      "away": "Sunderland A.F.C.",
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-10T20:00:00Z",
+      "home": "AC Milan",
+      "away": "Sunderland A.F.C.",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-13T14:00:00Z",
+      "home": "Sunderland A.F.C.",
+      "away": "Nottingham Forest F.C.",
+      "homeGoals": 2,
+      "awayGoals": 2,
       "teamIsHome": true
     },
     {
@@ -554,7 +382,7 @@
       "away": "Sunderland A.F.C.",
       "homeGoals": 1,
       "awayGoals": 0,
-      "teamIsHome": true
+      "teamIsHome": false
     },
     {
       "date": "2026-12-20T14:00:00Z",
@@ -562,48 +390,64 @@
       "away": "Crystal Palace F.C.",
       "homeGoals": 2,
       "awayGoals": 2,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-26T15:00:00Z",
+      "home": "Everton F.C.",
+      "away": "Sunderland A.F.C.",
+      "homeGoals": 0,
+      "awayGoals": 2,
       "teamIsHome": false
     },
     {
-      "date": "2026-12-27T19:00:00Z",
-      "home": "Crystal Palace F.C.",
-      "away": "Arsenal F.C.",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "teamIsHome": true
+      "date": "2026-12-30T19:30:00Z",
+      "home": "Manchester United F.C.",
+      "away": "Sunderland A.F.C.",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "teamIsHome": false
     }
   ],
-  "AFC Bournemouth": [
+  "Hull City A.F.C.": [
     {
-      "date": "2026-11-21T15:00:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Nottingham Forest F.C.",
+      "date": "2026-10-31T15:00:00Z",
+      "home": "Hull City A.F.C.",
+      "away": "Ipswich Town F.C.",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-11-07T15:00:00Z",
+      "home": "Arsenal F.C.",
+      "away": "Hull City A.F.C.",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-11-22T14:00:00Z",
+      "home": "Hull City A.F.C.",
+      "away": "Brighton & Hove Albion F.C.",
       "homeGoals": 2,
       "awayGoals": 0,
       "teamIsHome": true
     },
     {
-      "date": "2026-11-26T17:45:00Z",
-      "home": "RC Celta de Vigo",
-      "away": "AFC Bournemouth",
-      "homeGoals": 1,
-      "awayGoals": 2,
-      "teamIsHome": false
-    },
-    {
       "date": "2026-11-29T14:05:00Z",
-      "home": "Fulham F.C.",
-      "away": "AFC Bournemouth",
-      "homeGoals": 1,
-      "awayGoals": 2,
+      "home": "Crystal Palace F.C.",
+      "away": "Hull City A.F.C.",
+      "homeGoals": 2,
+      "awayGoals": 3,
       "teamIsHome": false
     },
     {
-      "date": "2026-12-02T20:15:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion F.C.",
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "date": "2026-12-02T19:30:00Z",
+      "home": "Hull City A.F.C.",
+      "away": "Nottingham Forest F.C.",
+      "homeGoals": 1,
+      "awayGoals": 1,
       "teamIsHome": true
     },
     {
@@ -612,14 +456,88 @@
       "away": "Hull City A.F.C.",
       "homeGoals": 0,
       "awayGoals": 2,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-14T20:00:00Z",
+      "home": "Hull City A.F.C.",
+      "away": "Tottenham Hotspur F.C.",
+      "homeGoals": 2,
+      "awayGoals": 0,
       "teamIsHome": true
     },
     {
-      "date": "2026-12-10T20:00:00Z",
-      "home": "AFC Bournemouth",
-      "away": "FC Viktoria Plzeň",
+      "date": "2026-12-19T15:00:00Z",
+      "home": "Manchester City F.C.",
+      "away": "Hull City A.F.C.",
       "homeGoals": 2,
-      "awayGoals": 3,
+      "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-26T17:30:00Z",
+      "home": "Hull City A.F.C.",
+      "away": "Liverpool F.C.",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-29T19:30:00Z",
+      "home": "Hull City A.F.C.",
+      "away": "Leeds United F.C.",
+      "homeGoals": 0,
+      "awayGoals": 5,
+      "teamIsHome": true
+    }
+  ],
+  "Arsenal F.C.": [
+    {
+      "date": "2026-11-21T17:30:00Z",
+      "home": "Newcastle United F.C.",
+      "away": "Arsenal F.C.",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-11-24T20:00:00Z",
+      "home": "Arsenal F.C.",
+      "away": "Borussia Dortmund",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-11-29T16:30:00Z",
+      "home": "Arsenal F.C.",
+      "away": "Manchester City F.C.",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-02T20:15:00Z",
+      "home": "Brentford F.C.",
+      "away": "Arsenal F.C.",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-06T16:30:00Z",
+      "home": "Tottenham Hotspur F.C.",
+      "away": "Arsenal F.C.",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-09T20:00:00Z",
+      "home": "Arsenal F.C.",
+      "away": "Real Madrid",
+      "homeGoals": 2,
+      "awayGoals": 4,
       "teamIsHome": true
     },
     {
@@ -628,7 +546,163 @@
       "away": "AFC Bournemouth",
       "homeGoals": 4,
       "awayGoals": 1,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-20T16:30:00Z",
+      "home": "Arsenal F.C.",
+      "away": "Manchester United F.C.",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-27T19:00:00Z",
+      "home": "Crystal Palace F.C.",
+      "away": "Arsenal F.C.",
+      "homeGoals": 1,
+      "awayGoals": 1,
       "teamIsHome": false
+    },
+    {
+      "date": "2026-12-30T19:30:00Z",
+      "home": "Fulham F.C.",
+      "away": "Arsenal F.C.",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "teamIsHome": false
+    }
+  ],
+  "Ipswich Town F.C.": [
+    {
+      "date": "2026-10-31T15:00:00Z",
+      "home": "Hull City A.F.C.",
+      "away": "Ipswich Town F.C.",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-11-08T14:00:00Z",
+      "home": "Ipswich Town F.C.",
+      "away": "AFC Bournemouth",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-11-21T15:00:00Z",
+      "home": "Tottenham Hotspur F.C.",
+      "away": "Ipswich Town F.C.",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-11-28T17:30:00Z",
+      "home": "Ipswich Town F.C.",
+      "away": "Aston Villa F.C.",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-01T20:00:00Z",
+      "home": "Coventry City Football Club",
+      "away": "Ipswich Town F.C.",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-05T15:00:00Z",
+      "home": "Leeds United F.C.",
+      "away": "Ipswich Town F.C.",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-12T15:00:00Z",
+      "home": "Ipswich Town F.C.",
+      "away": "Newcastle United F.C.",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-20T14:00:00Z",
+      "home": "Brighton & Hove Albion F.C.",
+      "away": "Ipswich Town F.C.",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-26T15:00:00Z",
+      "home": "Ipswich Town F.C.",
+      "away": "Brentford F.C.",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-30T20:15:00Z",
+      "home": "Ipswich Town F.C.",
+      "away": "Chelsea F.C.",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "teamIsHome": true
+    }
+  ],
+  "Liverpool F.C.": [
+    {
+      "date": "2026-11-25T20:00:00Z",
+      "home": "Club Brugge KV",
+      "away": "Liverpool F.C.",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-11-29T12:00:00Z",
+      "home": "Everton F.C.",
+      "away": "Liverpool F.C.",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-02T19:30:00Z",
+      "home": "Liverpool F.C.",
+      "away": "Sunderland A.F.C.",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-05T12:30:00Z",
+      "home": "Chelsea F.C.",
+      "away": "Liverpool F.C.",
+      "homeGoals": 3,
+      "awayGoals": 0,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-09T20:00:00Z",
+      "home": "Liverpool F.C.",
+      "away": "FC Porto",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "teamIsHome": true
+    },
+    {
+      "date": "2026-12-12T15:00:00Z",
+      "home": "Liverpool F.C.",
+      "away": "Leeds United F.C.",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "teamIsHome": true
     },
     {
       "date": "2026-12-16T20:00:00Z",
@@ -636,34 +710,34 @@
       "away": "AFC Bournemouth",
       "homeGoals": 4,
       "awayGoals": 2,
-      "teamIsHome": false
+      "teamIsHome": true
     },
     {
-      "date": "2026-12-19T15:00:00Z",
-      "home": "AFC Bournemouth",
-      "away": "Coventry City Football Club",
-      "homeGoals": 1,
+      "date": "2026-12-19T17:30:00Z",
+      "home": "Liverpool F.C.",
+      "away": "Tottenham Hotspur F.C.",
+      "homeGoals": 2,
       "awayGoals": 1,
       "teamIsHome": true
     },
     {
-      "date": "2026-12-26T15:00:00Z",
-      "home": "Tottenham Hotspur F.C.",
-      "away": "AFC Bournemouth",
+      "date": "2026-12-26T17:30:00Z",
+      "home": "Hull City A.F.C.",
+      "away": "Liverpool F.C.",
       "homeGoals": 1,
-      "awayGoals": 0,
+      "awayGoals": 1,
+      "teamIsHome": false
+    },
+    {
+      "date": "2026-12-30T20:15:00Z",
+      "home": "Aston Villa F.C.",
+      "away": "Liverpool F.C.",
+      "homeGoals": 2,
+      "awayGoals": 5,
       "teamIsHome": false
     }
   ],
   "Coventry City Football Club": [
-    {
-      "date": "2026-10-24T14:00:00Z",
-      "home": "Coventry City Football Club",
-      "away": "Fulham F.C.",
-      "homeGoals": 0,
-      "awayGoals": 1,
-      "teamIsHome": true
-    },
     {
       "date": "2026-10-31T15:00:00Z",
       "home": "Coventry City Football Club",
@@ -735,88 +809,14 @@
       "homeGoals": 1,
       "awayGoals": 3,
       "teamIsHome": true
-    }
-  ],
-  "Brentford F.C.": [
+    },
     {
-      "date": "2026-10-28T19:45:00Z",
-      "home": "Sunderland A.F.C.",
+      "date": "2026-12-30T19:30:00Z",
+      "home": "Coventry City Football Club",
       "away": "Brentford F.C.",
-      "homeGoals": 3,
-      "awayGoals": 2,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-10-31T15:00:00Z",
-      "home": "Brentford F.C.",
-      "away": "Nottingham Forest F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-11-08T14:00:00Z",
-      "home": "Brighton & Hove Albion F.C.",
-      "away": "Brentford F.C.",
-      "homeGoals": 2,
-      "awayGoals": 0,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-11-23T20:00:00Z",
-      "home": "Brentford F.C.",
-      "away": "Everton F.C.",
-      "homeGoals": 4,
-      "awayGoals": 0,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-11-28T15:00:00Z",
-      "home": "Manchester United F.C.",
-      "away": "Brentford F.C.",
-      "homeGoals": 0,
-      "awayGoals": 4,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-02T20:15:00Z",
-      "home": "Brentford F.C.",
-      "away": "Arsenal F.C.",
       "homeGoals": 1,
-      "awayGoals": 1,
+      "awayGoals": 3,
       "teamIsHome": true
-    },
-    {
-      "date": "2026-12-05T20:00:00Z",
-      "home": "Brentford F.C.",
-      "away": "Manchester City F.C.",
-      "homeGoals": 1,
-      "awayGoals": 1,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-12T15:00:00Z",
-      "home": "Fulham F.C.",
-      "away": "Brentford F.C.",
-      "homeGoals": 0,
-      "awayGoals": 2,
-      "teamIsHome": false
-    },
-    {
-      "date": "2026-12-19T12:30:00Z",
-      "home": "Brentford F.C.",
-      "away": "Newcastle United F.C.",
-      "homeGoals": 1,
-      "awayGoals": 4,
-      "teamIsHome": true
-    },
-    {
-      "date": "2026-12-26T15:00:00Z",
-      "home": "Ipswich Town F.C.",
-      "away": "Brentford F.C.",
-      "homeGoals": 0,
-      "awayGoals": 0,
-      "teamIsHome": false
     }
   ]
 }
